@@ -1,5 +1,5 @@
 interface:
-  display_name: SLOCK Reel 영상 제작
+  display_name: SR_Video Production
   short_description: 확정 대본과 브랜드 자료로 SLOCK 릴스와 수정 가능한 편집 프로젝트 제작
   default_prompt: $slock-reel-video 확정 대본과 첨부 자료로 SLOCK 릴스를 제작하고 CapCut에서 수정할 수 있도록
     편집 프로젝트까지 준비해 줘.

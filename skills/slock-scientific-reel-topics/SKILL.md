@@ -12,7 +12,7 @@ description: SLOCK Scientific Reel의 다음 주제를 AI 주도로 발굴하거
 - 연결된 사내 자료에서 최신 SLOCK 및 TorX++ 제품 정보와 카탈로그를 확인한다. 제품 특징을 추정하지 않으며 제품과 무관한 주제를 억지로 연결하지 않는다.
 - 매번 [SLOCK Content Library](https://chatgpt.com/space/page_941ddee2a9d8819183f9f31d2ff1e814)를 ChatGPT Space의 페이지 읽기 기능으로 조회한다. 페이지 ID: `page_941ddee2a9d8819183f9f31d2ff1e814`. 제목뿐 아니라 질문, 핵심 결과, 연구를 비교한다. 후속편은 새로운 질문이나 근거가 무엇인지 밝힌다.
 - 고객 질문, 피드백, 마케팅 전략은 필요할 때 연결된 자료에서 참고한다. Instagram은 기록 누락이 의심될 때 보조적으로만 확인한다. 접근 불가 시 그 사실을 알리고 사용 가능한 기록으로 진행한다. 중복 확인을 완료했다고 주장하지 않는다.
-- Content Library는 이 단계에서 읽기 전용이다. 주제 선정 또는 대본 작성만으로 행을 추가하지 않는다. 영상 제작 완료 시에만 제작 담당자가 등록한다. Research / assets 칸에는 `[Messias et al. (2019)](https://doi.org/10.1111/jcpe.13119)`처럼 제1저자 성, et al., 연도에 DOI 또는 공식 원문 링크를 연결한다. 단독 저자라면 et al.을 생략한다. 기존 행은 보존한다.
+- Content Library는 이 단계에서 읽기 전용이다. 주제 선정 또는 대본 작성만으로 행을 추가하지 않는다. CapCut 최종 편집 완료를 사용자가 명시적으로 알린 뒤에만 `slock-capcut-export`가 등록한다. Research / assets 칸에는 `[Messias et al. (2019)](https://doi.org/10.1111/jcpe.13119)`처럼 제1저자 성, et al., 연도에 DOI 또는 공식 원문 링크를 연결한다. 단독 저자라면 et al.을 생략한다. 기존 행은 보존한다.
 
 ## 2. 주제 발굴 및 브레인스토밍
 
