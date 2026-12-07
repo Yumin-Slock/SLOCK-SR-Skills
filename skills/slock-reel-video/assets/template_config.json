@@ -1,0 +1,84 @@
+{
+  "canvas": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "bands": {
+    "top_height": 420,
+    "bottom_start": 1190,
+    "fill": "#FFFFFF"
+  },
+  "alignment": {
+    "reference": "full_canvas",
+    "center_x": 540,
+    "reserve_right_ui_rail": false
+  },
+  "title": {
+    "center_x": 540,
+    "anchor": "middle",
+    "baselines": [
+      310,
+      384
+    ],
+    "sizes": [
+      58,
+      64
+    ]
+  },
+  "content": {
+    "x": 0,
+    "y": 420,
+    "width": 1080,
+    "height": 770
+  },
+  "comparison": {
+    "center_x": 540,
+    "column_centers": [
+      360,
+      720
+    ]
+  },
+  "custom_media": {
+    "x": 0,
+    "y": 420,
+    "width": 1080,
+    "height": 770
+  },
+  "captions": {
+    "center_x": 540,
+    "baselines": [
+      1260,
+      1320
+    ],
+    "font_size": 44
+  },
+  "logo": {
+    "x": 431.5,
+    "y": 1400,
+    "width": 217,
+    "height": 50
+  },
+  "sloki": {
+    "x": 600,
+    "y": 1006.75,
+    "width": 240,
+    "height": 173.25,
+    "column_center_x": 720
+  },
+  "preview": {
+    "reference_phone": [
+      941,
+      2048
+    ],
+    "default_fit": "cover",
+    "fits": [
+      "cover",
+      "contain"
+    ],
+    "ui_is_exported": false,
+    "note": "Reference simulation based on supplied screenshots; not an official or universal Instagram safe-zone specification."
+  },
+  "draft": false,
+  "scientific_content_note": "Illustrations explain geometry and bone level. Numeric comparison uses edit/result_data.json. Separate case radiographs are credited in the post caption."
+}

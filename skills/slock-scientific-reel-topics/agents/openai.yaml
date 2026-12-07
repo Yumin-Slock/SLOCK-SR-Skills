@@ -1,0 +1,14 @@
+interface:
+  display_name: SLOCK Scientific Reel 주제 선정
+  short_description: 임상 질문과 검증한 Q1·Q2 연구를 비교해 다음 릴스 주제를 고릅니다
+  default_prompt: $slock-scientific-reel-topics 다음 SLOCK Scientific Reel 주제 후보를 조사하고
+    가장 추천하는 주제를 알려줘.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

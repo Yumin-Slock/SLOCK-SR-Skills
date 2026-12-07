@@ -1,0 +1,13 @@
+interface:
+  display_name: SLOCK Reel 스크립트 작성
+  short_description: 선정된 주제와 자료를 SLOCK 릴스 내레이션과 장면표로 구성합니다
+  default_prompt: $slock-reel-script 이 주제와 자료로 SLOCK 릴스의 내레이션과 장면표를 작성해 줘.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
